@@ -1,0 +1,19 @@
+
+td, th{
+  color: var(--color);
+}
+tr{
+  border-color: var(--table-color-border);
+}
+
+.card{
+  background-color: var(--bg-card-two);
+  border: 1px solid var(--color-border);
+}
+svg{
+  width: 20px ;
+}
+
+.cursor{
+  cursor: pointer;
+}

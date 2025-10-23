@@ -1,0 +1,14 @@
+<ng-container *ngIf="notIsMovil , else isMovil">
+
+  <app-header></app-header>    
+  <router-outlet></router-outlet> 
+  <app-footer></app-footer>
+</ng-container>
+<ng-template #isMovil>
+  <div class="center-obje" style="min-height: calc(100vh - 60px);">
+    <app-error></app-error>
+    <h2 class="text-center">No puedes acceder a este sitio desde dispositivos moviles!</h2>
+  </div>  
+</ng-template>
+
+

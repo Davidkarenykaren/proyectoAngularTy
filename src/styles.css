@@ -1,0 +1,327 @@
+/* animate.css */
+@import '~animate.css/animate.min.css';
+:root {
+    --blanco: #f3f1f1;
+    --naranja: #f8ac4d;
+    --azul-oscuro: #064381;
+    --azul-claro: #488ac9;
+
+    --bg-color-green: linear-gradient(310deg, #17ad37 0%, #98ec2d 100%);
+    --bg-color-gray: linear-gradient(310deg, #627594 0%, #A8B8D8 100%);
+    ;
+    --color-button: #fdffff;
+    --color-black: #000;
+
+    /* dark mode*/
+    --negro: #292c30;
+    --two-black: #2c2d2ff5;
+}
+
+body {
+    --color: #292c30;
+    --basecolor: #f3f1f1;
+    --table-color-border: #dee2e6;
+    --bg-card: #f3f1f1;
+    --bg-card-two: #f3f1f1;
+    --color-border: #0000000d;
+    --two-base-color: #fff;
+    --text-color-a: #064381;
+    --color-sun: #111;
+    --rotate-sun: none:180deg;
+    --title: #292c30;
+    --card-text-gradient: linear-gradient(180deg, #292c30, #2c2d2ff5);
+    --color-input: #A1BDD914
+}
+
+body.dark-mode {
+    --color: #f3f1f1;
+    --basecolor: #292c30;
+    --table-color-border: #fdfeff1c;
+    --bg-card: #292c30;
+    --bg-card-two: #2c2d2ff5;
+    --color-border: #ffffff12;
+    --two-base-color: #2c2d2ff5;
+    --text-color-a: #999;
+    --color-sun: #ffff00;
+    --rotate-sun: rotate(180deg);
+    --title: #f5f5f7;
+    --card-text-gradient: linear-gradient(180deg, #fff, #77727285);
+    --color-input: #A1BDD914
+}
+
+.title-card {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    letter-spacing: -.01em;
+    line-height: 1;
+    background: var(--card-text-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+}
+.border-card{
+  background-color:var(--bg-card);
+  border: 1px solid var(--color-border);
+}
+.border-card:hover{
+  border: 1px solid var(--color);
+  cursor: move;
+}
+.border-card:hover .img-drag{
+  opacity: 1;
+  transition: 1s;
+}
+
+
+
+
+
+/*clientes*/
+.dark-mode .card2 .particulas {
+    box-shadow: 5px 5px 9px #303235,
+        -5px -5px 9px #36383b;
+}
+
+.dark-mode .card2 .particulas::before {
+    box-shadow: inset 5px 5px 9px #303235,
+        inset -5px -5px 9px #36383b !important;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--basecolor) !important;
+    color: var(--color) !important;
+    min-height: 100vh;
+    overflow-x: hidden
+}
+
+.center-obje {
+    display: grid;
+    place-items: center;
+}
+
+@media (min-width: 1200px) {
+    .main-content {
+        margin-left: 17.125rem;
+    }
+}
+
+.btn.bg-gradient-success {
+    font-weight: 700;
+    color: var(--blanco);
+}
+
+td a {
+    text-decoration: none;
+    color: var(--color);
+}
+
+td a:hover {
+    color: var(--color);
+
+}
+
+
+.min_height {
+    min-height: calc(100vh - 112px - 3rem);
+}
+
+/*
+.btn-principal-ike{
+    background-color: var(--naranja) !important;
+    border-radius: 10px !important;
+    box-shadow:  5px 5px 14px #cfcdcd,
+             -5px -5px 14px #fff;
+    color:var(--blanco) !important;
+}*/
+.borderplace .placeholder {
+    border-radius: 10px;
+}
+
+.placeholder {
+    background-color: #9999995e !important;
+}
+
+.error {
+    font-size: 2rem;
+    font-weight: 200;
+}
+
+.edit-icon {
+    width: 25px;
+    height: auto;
+}
+
+.bg-gradient-success {
+    background-image: var(--bg-color-green);
+}
+
+.bg-gradient-sucunday {
+    background-image: var(--bg-color-gray);
+}
+
+.dark-mode .modal {
+    --bs-modal-bg: var(--negro);
+}
+
+.switch-button {
+    display: inline-block;
+}
+
+.switch-button .switch-button__checkbox {
+    display: none;
+}
+
+.switch-button .switch-button__label {
+    background-image: var(--bg-color-gray);
+    width: 2.5rem;
+    height: 1.5rem;
+    border-radius: 3rem;
+    display: inline-block;
+    position: relative;
+}
+
+.switch-button .switch-button__label:before {
+    transition: .2s;
+    display: block;
+    position: absolute;
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: var(--color-button);
+    content: '';
+    border-radius: 50%;
+    box-shadow: inset 0px 0px 0px 1px var(--color-black);
+}
+
+.switch-button .switch-button__checkbox:checked+.switch-button__label {
+    background-image: var(--bg-color-green);
+}
+
+.switch-button .switch-button__checkbox:checked+.switch-button__label:before {
+    transform: translateX(1rem);
+}
+
+
+/*el tema dark se  puede mejorar con las variebles*/
+/*dark*/
+
+
+
+/*cuentas*/
+.dark-mode .aside-header {
+    background-color: var(--negro) !important;
+}
+
+.dark-mode .miga-pan span {
+    color: white !important;
+}
+
+.dark-mode .condicModal p {
+    background-color: var(--two-black) !important;
+}
+
+.dark-mode .aside button,
+.dark-mode .cond button {
+    color: gray !important;
+}
+
+.dark-mode .aside li:hover,
+.dark-mode .cond li:hover {
+    box-shadow: 5px 5px 11px #24272b,
+        -5px -5px 11px #2e3135 !important;
+}
+
+.dark-mode .cond li:hover .selecionado {
+    box-shadow: 0 0 4px #55ec40, 0 0 1px #55ec40, 0 0 2px #55ec40, 0 0 3px #55ec40 !important;
+    color: gray;
+}
+
+.dark-mode .line-border button {
+    color: var(--blanco);
+
+}
+
+.dark-mode .line-border button.active {
+    color: var(--blanco) !important;
+}
+
+.dark-mode .line-child {
+    background: linear-gradient(var(--negro), #00DFD8) !important;
+}
+
+.dark-mode .particulas,
+.dark-mode .particulas2 {
+    box-shadow: inset 13px 13px 43px #202225,
+        inset -13px -13px 43px #32363b !important;
+}
+
+.dark-mode .particulas::before,
+.dark-mode .particulas2::before {
+    box-shadow: 13px 13px 43px #202225,
+        -13px -13px 43px #32363b !important;
+}
+
+.dark-mode .neu-card {
+    box-shadow: 5px 5px 14px #25282b,
+        -5px -5px 14px #2d3035 !important;
+    background-color: var(--negro) !important;
+}
+
+.dark-mode .btn-principal-ike {
+    background: linear-gradient(315deg, #ffb852, #df9b45) !important;
+    box-shadow: 5px 5px 14px #232629,
+        -5px -5px 14px #2f3237;
+}
+
+.dark-mode .circle-logo {
+    background: linear-gradient(315deg, #2c2f33, #25282b) !important;
+    box-shadow: inset -6px -6px 12px #222528,
+        inset 6px 6px 12px #303338 !important;
+}
+
+.dark-mode .neu-card .input-login {
+    background-color: var(--negro) !important;
+    box-shadow: inset -5px 5px 10px #232629,
+        inset 5px -5px 10px #2f3237 !important;
+}
+
+.dark-mode .neu-card .input-login input {
+    color: var(--blanco);
+}
+
+.dark-mode .line-border {
+    background-color: var(--negro) !important;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+    background-color: #fff;
+}
+
+::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    -webkit-box-shadow: inset 0 0 6px #000;
+}
+
+.rta-vacia {
+    border: 1px solid var(--color-border);
+}
+
+.circulo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    border: 1px dashed var(--color-border);
+}
+
+
+/*borde con color*/
+.borde-color {
+    border: 2px solid transparent;
+    background-image: linear-gradient(#111111, #111111), linear-gradient(90deg, red, blue);
+    background-origin: border-box;
+    background-clip: content-box, border-box;
+}
